@@ -1,0 +1,7 @@
+.settings/
+/target/
+/bin/
+resources/vocaloids.txt
+.classpath
+.project
+dependency-reduced-pom.xml
